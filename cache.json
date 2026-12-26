@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "title": "GitHub Public Timeline Feed",
+      "feedUrl": "https://raw.githubusercontent.com/khulnasoft-bot/feeds/main/github.atom",
+      "siteUrl": "https://github.com/khulnasoft",
+      "articles": [
+        {
+          "id": "https://github.com/khulnasoft/ollama-model",
+          "author": null,
+          "description": "khulnasoft\n      \n      added\n      khulnasoft-bot\n      to\n      khulnasoft/ollama-model\n      \n        · December 10, 2026 17:01",
+          "link": "https://github.com/khulnasoft/ollama-model",
+          "publishedOn": "2026-12-11T01:01:33.000Z",
+          "wordCount": 2336,
+          "title": "khulnasoft added khulnasoft-bot to khulnasoft/ollama-model",
+          "imageUrl": "https://opengraph.githubassets.com/464270c22b538cb4a4c29c709af23f3ae35d79a11a1f350bc7c8a68a8084a2ab/khulnasoft/ollama-model"
+        }
+      ]
+    }
+  ],
+  "cliVersion": "1.15.1"
+}
